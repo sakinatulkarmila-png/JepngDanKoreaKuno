@@ -1,0 +1,155 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(#f5e9d8, #e5f5f1);
+    color: #4a392a;
+    overflow-x: hidden;
+}
+
+.page {
+    max-width: 700px;
+    margin: 60px auto;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
+
+.title {
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+input {
+    padding: 14px;
+    width: 70%;
+    border-radius: 12px;
+    border: 2px solid #ccb8a3;
+    font-size: 18px;
+}
+
+button {
+    margin-top: 25px;
+    padding: 12px 22px;
+    font-size: 18px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    background: #b2d8cc;
+    transition: 0.25s;
+}
+button:hover {
+    transform: translateY(-3px);
+}
+
+/* Quiz Box */
+#quiz-container {
+    margin-top: 40px;
+    background: rgba(255,255,255,0.7);
+    border-radius: 18px;
+    padding: 25px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+}
+
+.option-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    background: #eef2ef;
+    border: 2px solid #cfc3ac;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: 0.25s;
+}
+
+.option-btn:hover {
+    background: #dceee8;
+    transform: translateX(5px);
+}
+
+/* Correct / Wrong */
+.correct {
+    background: #b8e6c9 !important;
+    border-color: #7bbf8a !important;
+}
+.wrong {
+    background: #e9b1b1 !important;
+    border-color: #bb6c6c !important;
+}
+
+/* Comparison Table */
+#comparison-box {
+    margin-top: 30px;
+    text-align: left;
+    padding: 20px;
+    background: rgba(255,255,255,0.65);
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.compare-item {
+    margin-bottom: 15px;
+    padding: 12px;
+    background: #f8f3ea;
+    border-radius: 10px;
+    border-left: 5px solid #c1a98e;
+}
+
+/* Badge */
+.badge {
+    font-size: 22px;
+    font-weight: 700;
+    color: #3a2d1e;
+    margin-top: 15px;
+}
+
+/* Decorative Floating Ornaments */
+.floating-decor {
+    position: fixed;
+    width: 120px;
+    height: 120px;
+    opacity: 0.45;
+    background-size: contain;
+    background-repeat: no-repeat;
+    z-index: -1;
+    animation: float 6s ease-in-out infinite;
+}
+
+.decor-left {
+    top: 20%;
+    left: -20px;
+    background-image: url("https://i.ibb.co/2yN4sgH/torii.png");
+}
+.decor-right {
+    top: 60%;
+    right: -20px;
+    background-image: url("https://i.ibb.co/vcnDqcm/fan.png");
+}
+
+/* Animations */
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-18px); }
+    100% { transform: translateY(0); }
+}
+
+.fade-in {
+    animation: fade 1.2s ease forwards;
+    opacity: 0;
+}
+@keyframes fade {
+    to { opacity: 1; }
+}
+
+.slide-up {
+    animation: slideUp 1.2s ease forwards;
+    opacity: 0;
+    transform: translateY(40px);
+}
+@keyframes slideUp {
+    to { opacity: 1; transform: translateY(0); }
+}
