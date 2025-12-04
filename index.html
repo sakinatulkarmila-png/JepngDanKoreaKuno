@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History Quiz – Jepang & Korea Kuno</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Dekor kiri-kanan -->
+    <div class="floating-decor decor-left"></div>
+    <div class="floating-decor decor-right"></div>
+
+    <!-- PAGE 1 – USER NAME -->
+    <section id="page-name" class="page active fade-in">
+        <h1 class="title">Masukkan Nama</h1>
+        <input type="text" id="username" placeholder="Nama kamu..." />
+        <button id="start-btn">Mulai Quiz</button>
+    </section>
+
+    <!-- PAGE 2 – QUIZ -->
+    <section id="page-quiz" class="page hidden slide-up">
+        <h2 id="quiz-username"></h2>
+        <div id="quiz-container">
+            <h2 id="question-text"></h2>
+            <div id="options"></div>
+            <button id="next-btn" class="hidden">Lanjut</button>
+        </div>
+    </section>
+
+    <!-- PAGE 3 – RESULT -->
+    <section id="page-result" class="page hidden fade-in">
+        <h1>Hasil Quiz</h1>
+        <p id="result-name"></p>
+        <p id="score-text"></p>
+        <p id="badge-text" class="badge"></p>
+
+        <div id="comparison-box"></div>
+
+        <button onclick="location.reload()">Ulangi</button>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
